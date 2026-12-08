@@ -46,7 +46,7 @@ html! {
 
    ```toml
    [env]
-   FONT_AWESOME_TOKEN = "{{ exec(command='mull secrets get font-awesome') }}"
+   FONT_AWESOME_TOKEN = "{{ exec(command='mull secrets get byte/font-awesome/api/token') }}"
    ```
 
    Or set `FONT_AWESOME_TOKEN_COMMAND` to a shell command that prints the token.
@@ -55,7 +55,7 @@ html! {
    shell's environment:
 
    ```sh
-   export FONT_AWESOME_TOKEN_COMMAND='mull secrets get font-awesome'
+   export FONT_AWESOME_TOKEN_COMMAND='mull secrets get byte/font-awesome/api/token'
    ```
 
 3. In CI, either provide the token as a secret or build with the `test-icons`
